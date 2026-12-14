@@ -1,0 +1,38 @@
+{
+  "format": "MathSpaceXR",
+  "version": 1,
+  "scene": {
+    "items": [
+      {
+        "expr": "x^2+y^2+z^2=9",
+        "color": "#8053eb",
+        "opacity": 0.93,
+        "options": {}
+      },
+      {
+        "expr": "(sqrt(9-b^2)*cos(t),sqrt(9-b^2)*sin(t),b)",
+        "color": "#ff732c",
+        "opacity": 1,
+        "options": {
+          "radius": 0.065
+        }
+      }
+    ],
+    "params": {
+      "b": 0.85
+    },
+    "limits": {
+      "b": {
+        "min": -2.95,
+        "max": 2.95,
+        "step": 0.01
+      }
+    },
+    "flat": false
+  },
+  "display": {
+    "axes": true,
+    "grid": true,
+    "wire": true
+  }
+}

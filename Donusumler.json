@@ -1,0 +1,122 @@
+{
+  "format": "MathSpaceXR",
+  "version": 1,
+  "scene": {
+    "flat": true,
+    "example": -1,
+    "params": {
+      "a": 1.6,
+      "b": 1.1,
+      "c": 90,
+      "h": -3,
+      "k": -2.5
+    },
+    "limits": {
+      "a": {
+        "min": -4,
+        "max": 4,
+        "step": 0.01
+      },
+      "b": {
+        "min": -4,
+        "max": 4,
+        "step": 0.01
+      },
+      "c": {
+        "min": -180,
+        "max": 180,
+        "step": 1
+      },
+      "h": {
+        "min": -4,
+        "max": 4,
+        "step": 0.05
+      },
+      "k": {
+        "min": -4,
+        "max": 4,
+        "step": 0.05
+      }
+    },
+    "items": [
+      {
+        "expr": "(a, b)",
+        "color": "#ed7616",
+        "options": {
+          "pointRadius": 0.115
+        },
+        "opacity": 1,
+        "visible": true
+      },
+      {
+        "expr": "(a*cos(c*pi/180)-b*sin(c*pi/180), a*sin(c*pi/180)+b*cos(c*pi/180))",
+        "color": "#7144d6",
+        "options": {
+          "pointRadius": 0.095
+        },
+        "opacity": 1,
+        "visible": true
+      },
+      {
+        "expr": "(a+h, b+k)",
+        "color": "#2167d0",
+        "options": {
+          "pointRadius": 0.095
+        },
+        "opacity": 1,
+        "visible": true
+      },
+      {
+        "expr": "(a, -b)",
+        "color": "#0b9767",
+        "options": {
+          "pointRadius": 0.095
+        },
+        "opacity": 1,
+        "visible": true
+      },
+      {
+        "expr": "(a*cos(t*c*pi/180)-b*sin(t*c*pi/180), a*sin(t*c*pi/180)+b*cos(t*c*pi/180))",
+        "color": "#7144d6",
+        "options": {
+          "t0": 0,
+          "t1": 1,
+          "radius": 0.014,
+          "res": 22
+        },
+        "opacity": 0.78,
+        "visible": true
+      },
+      {
+        "expr": "(a+t*h, b+t*k)",
+        "color": "#2167d0",
+        "options": {
+          "t0": 0,
+          "t1": 1,
+          "radius": 0.014,
+          "res": 12
+        },
+        "opacity": 0.78,
+        "visible": true
+      },
+      {
+        "expr": "(a, b*(1-2*t))",
+        "color": "#0b9767",
+        "options": {
+          "t0": 0,
+          "t1": 1,
+          "radius": 0.014,
+          "res": 12
+        },
+        "opacity": 0.78,
+        "visible": true
+      }
+    ]
+  },
+  "display": {
+    "axes": true,
+    "grid": true,
+    "wire": false,
+    "walk": false
+  }
+}
